@@ -39,7 +39,7 @@ Here are some ideas to get you started:
 - Contact me: **[your email or preferred contact]**
 
 ## Nameplate
--->
+
 
 ```text
 ╔════════════════════════════════════╗
@@ -49,7 +49,7 @@ Here are some ideas to get you started:
 ║       building things with code    ║
 ╚════════════════════════════════════╝
 ```
-
+-->
 ## Languages & tools
 
 <p>
@@ -83,7 +83,7 @@ Still building | building... | building...|
 ## Recent activity
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SKRei&theme=tokyo-night&hide_border=true" alt="GitHub activity graph">
--->
+
 ## Contributions
 
 <p align="center">
@@ -93,7 +93,7 @@ Still building | building... | building...|
     width="100%"
   />
 </p>
-
+-->
 ---
 
 <p align="center">
